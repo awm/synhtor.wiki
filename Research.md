@@ -14,7 +14,7 @@ This page collects some (non-exhaustive) information about syntax highlighting i
 * Pygments
 * Rainbow
 * Scintilla
- * Used by several editors including SciTE and Notepad++
+  * Used by several editors including SciTE and Notepad++
 * Sublime Text
 * SyntaxHighlighter
 * Textmate
