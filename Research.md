@@ -34,10 +34,10 @@ This page collects some (non-exhaustive) information about syntax highlighting i
   * https://github.com/adobe/brackets/wiki/Language-Support
   * http://codemirror.net/doc/manual.html#modeapi
 * Visual Studio and Eclipse implement syntax highlighting as custom plugins to the IDE using languages such as C#, and Java:
- * http://help.eclipse.org/oxygen/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/editors_highlighting.htm
- * https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-highlighting-text
- * https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/implementing-syntax-coloring
+  * http://help.eclipse.org/oxygen/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/editors_highlighting.htm
+  * https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-highlighting-text
+  * https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/implementing-syntax-coloring
 * Xcode uses plugins based on the (poorly documented) xclangspec format.  Some examples:
- * https://github.com/apollographql/xcode-graphql/blob/master/GraphQL.xclangspec
- * https://github.com/bastos/lua-xcode-coloring/blob/master/Lua.xclangspec
- * https://github.com/golang/go/blob/release-branch.go1.3/misc/xcode/4/go.xclangspec
+  * https://github.com/apollographql/xcode-graphql/blob/master/GraphQL.xclangspec
+  * https://github.com/bastos/lua-xcode-coloring/blob/master/Lua.xclangspec
+  * https://github.com/golang/go/blob/release-branch.go1.3/misc/xcode/4/go.xclangspec
