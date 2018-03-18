@@ -6,7 +6,7 @@ This page collects some (non-exhaustive) information about syntax highlighting i
 * Brackets
 * Eclipse
 * Emacs
-* Gedit
+* Gedit (and GtkSourceView widget)
 * GNU Source-highlight
 * highlight.js
 * Kate
@@ -26,18 +26,29 @@ This page collects some (non-exhaustive) information about syntax highlighting i
 # Notes
 
 * Atom, Sublime Text, TextMate, and VS Code all use a closely related structure for syntax definitions, though they vary in format (CSON/JSON, YAML, Property List).  Some details for each follow:
+  * https://code.visualstudio.com/docs/extensions/themes-snippets-colorizers#_adding-a-new-language-colorizer
   * https://flight-manual.atom.io/hacking-atom/sections/creating-a-grammar/
   * https://manual.macromates.com/en/language_grammars
   * https://www.sublimetext.com/docs/3/syntax.html
-  * https://code.visualstudio.com/docs/extensions/themes-snippets-colorizers#_adding-a-new-language-colorizer
-* Brackets uses CodeMirror modes, which are language parsers implemented in JavaScript:
-  * https://github.com/adobe/brackets/wiki/Language-Support
-  * http://codemirror.net/doc/manual.html#modeapi
 * Visual Studio and Eclipse implement syntax highlighting as custom plugins to the IDE using languages such as C#, and Java:
   * http://help.eclipse.org/oxygen/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/editors_highlighting.htm
-  * https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-highlighting-text
   * https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/implementing-syntax-coloring
+  * https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-highlighting-text
 * Xcode uses plugins based on the (poorly documented) xclangspec format.  Some examples:
   * https://github.com/apollographql/xcode-graphql/blob/master/GraphQL.xclangspec
   * https://github.com/bastos/lua-xcode-coloring/blob/master/Lua.xclangspec
   * https://github.com/golang/go/blob/release-branch.go1.3/misc/xcode/4/go.xclangspec
+* Emacs language modes are written in Emacs Lisp:
+  * http://ergoemacs.org/emacs/elisp_syntax_coloring.html
+  * https://www.emacswiki.org/emacs/ModeTutorial
+* GtkSourceView uses XML language definition files:
+  * https://developer.gnome.org/gtksourceview/stable/pt03.html
+* GNU Source-highlight uses another format of definition file:
+  * https://www.gnu.org/software/src-highlite/source-highlight.html#Language-Definitions
+* Highlight.js, Prism, Rainbow, SyntaxHighlighter, and Brackets (via CodeMirror modes) all implement language parsers in JavaScript:
+  * http://alexgorbatchev.com/SyntaxHighlighter/manual/brushes/custom.html
+  * http://codemirror.net/doc/manual.html#modeapi
+  * http://highlightjs.readthedocs.io/en/latest/language-guide.html
+  * http://prismjs.com/extending.html#language-definitions
+  * https://github.com/adobe/brackets/wiki/Language-Support
+  * https://github.com/ccampbell/rainbow
