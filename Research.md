@@ -41,8 +41,9 @@ This page collects some (non-exhaustive) information about syntax highlighting i
 * Emacs language modes are written in Emacs Lisp:
   * http://ergoemacs.org/emacs/elisp_syntax_coloring.html
   * https://www.emacswiki.org/emacs/ModeTutorial
-* GtkSourceView uses XML language definition files:
+* GtkSourceView and Kate use different XML language definition files:
   * https://developer.gnome.org/gtksourceview/stable/pt03.html
+  * https://docs.kde.org/trunk5/en/applications/katepart/highlight.html
 * GNU Source-highlight uses another format of definition file:
   * https://www.gnu.org/software/src-highlite/source-highlight.html#Language-Definitions
 * Highlight.js, Prism, Rainbow, SyntaxHighlighter, and Brackets (via CodeMirror modes) all implement language parsers in JavaScript:
@@ -52,3 +53,12 @@ This page collects some (non-exhaustive) information about syntax highlighting i
   * http://prismjs.com/extending.html#language-definitions
   * https://github.com/adobe/brackets/wiki/Language-Support
   * https://github.com/ccampbell/rainbow
+* Nano uses a regex-based syntax highlighting subset of its configuration file format:
+  * https://www.nano-editor.org/dist/v2.9/nanorc.5.html#SYNTAX%20HIGHLIGHTING
+* Pygments uses lexers written in Python with a collection of regexes:
+  * http://pygments.org/docs/lexerdevelopment/
+* Scintilla lexers are written directly in C++:
+  * http://www.scintilla.org/ScintillaDoc.html
+* Vim has many features for syntax files, which can be written in vimscript:
+  * http://learnvimscriptthehardway.stevelosh.com/chapters/45.html
+  * http://vimdoc.sourceforge.net/htmldoc/syntax.html
