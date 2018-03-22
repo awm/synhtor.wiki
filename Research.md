@@ -23,7 +23,7 @@ This page collects some (non-exhaustive) information about syntax highlighting i
 * Visual Studio Code
 * Xcode
 
-# Notes
+# Sources
 
 * Atom, Sublime Text, TextMate, and VS Code all use a closely related structure for syntax definitions, though they vary in format (CSON/JSON, YAML, Property List).  Some details for each follow:
   * https://code.visualstudio.com/docs/extensions/themes-snippets-colorizers#_adding-a-new-language-colorizer
@@ -62,3 +62,17 @@ This page collects some (non-exhaustive) information about syntax highlighting i
 * Vim has many features for syntax files, which can be written in vimscript:
   * http://learnvimscriptthehardway.stevelosh.com/chapters/45.html
   * http://vimdoc.sourceforge.net/htmldoc/syntax.html
+
+# Common Features
+
+Most syntax handlers share a set of common features:
+
+* A method of identifying the types of applicable content by file name matching, mime type, or scanning the contents of the file.
+* A method of identifying the different lexical tokens in the scanned content, either by using some form of pattern matching or by using a state machine (which is really all that pattern matching is for the most part).
+* A method of classifying the tokens into different groups.
+
+In addition, they may also provide:
+
+* A method of identifying the scope of various features of the content, for example brace and tag matching.
+* The ability to apply other lexers to certain scopes within the content (the common example is JavaScript embedded in HTML).
+* Styles and/or colour schemes to apply to different token classes or scopes.  Often these may be defaults that a user can override in other configuration settings.
